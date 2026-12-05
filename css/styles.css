@@ -166,15 +166,11 @@ body {
 }
 
 .brand-mark {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 32px;
   height: 32px;
-  border-radius: 50%;
-  font-size: 0.85rem;
-  font-weight: 700;
-  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-indigo));
-  color: #05070e;
+  border-radius: 9px;
+  flex-shrink: 0;
 }
 
 .brand-name {
