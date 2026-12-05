@@ -7,26 +7,7 @@ document.documentElement.classList.add("js-ready");
 initI18n();
 
 // 2. Initialize Interactive 3D Scroll-Driven Canvas
-const bgController = initBackgroundCanvas();
-
-const motionBtn = document.getElementById("motion-toggle");
-if (motionBtn) {
-  const syncMotionButton = (paused) => {
-    motionBtn.classList.toggle("is-paused", paused);
-    motionBtn.setAttribute(
-      "aria-label",
-      paused ? "Play background motion" : "Pause background motion"
-    );
-  };
-
-  syncMotionButton(bgController.isPaused());
-
-  motionBtn.addEventListener("click", () => {
-    const nextPaused = !bgController.isPaused();
-    bgController.setPaused(nextPaused);
-    syncMotionButton(nextPaused);
-  });
-}
+initBackgroundCanvas();
 
 // 3. Fallback Scroll Progress Bar for browsers without CSS scroll-driven animations
 const progressEl = document.getElementById("scroll-progress");

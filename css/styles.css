@@ -228,38 +228,6 @@ body {
   color: var(--text-primary);
 }
 
-.icon-btn {
-  appearance: none;
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: 1px solid var(--border-glass);
-  background: rgba(255, 255, 255, 0.05);
-  color: var(--text-secondary);
-  cursor: pointer;
-  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.icon-btn:hover {
-  color: var(--text-primary);
-  border-color: var(--border-glass-hover);
-  background: rgba(255, 255, 255, 0.1);
-}
-
-.icon-btn .icon-play {
-  display: none;
-}
-
-.icon-btn.is-paused .icon-pause {
-  display: none;
-}
-
-.icon-btn.is-paused .icon-play {
-  display: block;
-}
-
 .btn-cv-sm {
   display: inline-flex;
   align-items: center;
