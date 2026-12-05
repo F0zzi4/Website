@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DF Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="100%" stop-color="#05060b" />
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#06070c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Squircle background -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)" stroke="url(#strokeGrad)" stroke-width="2" />
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#glowGrad)" />
+
+  <!-- Geometric D -->
+  <path
+    d="M15 19 H24.5 C31.5 19 35.5 23.8 35.5 32 C35.5 40.2 31.5 45 24.5 45 H15 Z M20.2 23.8 V40.2 H24.2 C28.2 40.2 30.3 37.3 30.3 32 C30.3 26.7 28.2 23.8 24.2 23.8 Z"
+    fill="url(#strokeGrad)"
+  />
+
+  <!-- Geometric F -->
+  <path
+    d="M39 19 H50.5 V23.8 H44.2 V29.6 H49.2 V34.4 H44.2 V45 H39 Z"
+    fill="#f8fafc"
+  />
+
+  <!-- Accent constellation node -->
+  <circle cx="50.5" cy="43.5" r="2.2" fill="#38bdf8" />
+</svg>
