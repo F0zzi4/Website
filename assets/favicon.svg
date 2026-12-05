@@ -4,7 +4,7 @@
       <stop offset="0%" stop-color="#0b1020" />
       <stop offset="100%" stop-color="#05060b" />
     </linearGradient>
-    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="strokeGrad" gradientUnits="userSpaceOnUse" x1="12" y1="18" x2="54" y2="46">
       <stop offset="0%" stop-color="#38bdf8" />
       <stop offset="55%" stop-color="#818cf8" />
       <stop offset="100%" stop-color="#c084fc" />
@@ -29,7 +29,7 @@
   <!-- Geometric F -->
   <path
     d="M39 19 H50.5 V23.8 H44.2 V29.6 H49.2 V34.4 H44.2 V45 H39 Z"
-    fill="#f8fafc"
+    fill="url(#strokeGrad)"
   />
 
   <!-- Accent constellation node -->
